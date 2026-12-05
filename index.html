@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSUN Map Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <!-- Left side with instructions, questions, and results -->
+        <section class="quiz-panel">
+            <h1>CSUN Map Quiz</h1>
+            <p class="instructions">Double-click on the map where you think each location is.</p>
+            <div id="timer">Time: 00:00.00</div>
+            <ul id="question-list"></ul>
+            <div id="final-score"></div>
+            <button id="play-again" class="hidden">Play Again</button>
+        </section>
+
+        <!-- Right side with the Google Map goes inside this div -->
+        <div id="map"></div>
+    </main>
+
+    <!-- script first, then Google Maps (which calls initMap when it's ready) -->
+    <script src="script.js" defer></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBKrcjhejKDOs3fEIGJueWP4n-Ikt7IHKM&loading=async&callback=initMap" defer></script>
+</body>
+
+</html>

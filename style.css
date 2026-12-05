@@ -1,0 +1,86 @@
+/* Page background and font */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Georgia, serif;
+    background-color: #e8dcbd;
+}
+
+/* Quiz panel on the left, map on the right */
+.container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.quiz-panel {
+    width: 320px;
+}
+
+/* The map needs a set size, or it won't show up at all */
+#map {
+    width: 600px;
+    height: 600px;
+}
+
+/* Question and result list */
+#question-list {
+    list-style: none;
+    padding: 0;
+}
+
+#question-list li {
+    padding: 4px 8px;
+    text-align: center;
+}
+
+/* Blue bar for each question */
+.question {
+    background-color: #2f80c0;
+    color: #000;
+}
+
+.correct {
+    color: #2e7d32;
+}
+
+.incorrect {
+    color: #d32f2f;
+}
+
+/* Big final score */
+#final-score {
+    margin-top: 20px;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Live timer */
+#timer {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Play Again button (hidden until the quiz ends) */
+#play-again {
+    display: block;
+    margin: 15px auto;
+    padding: 8px 20px;
+    font-family: inherit;
+    font-size: 1.1em;
+    color: white;
+    background-color: #2f80c0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#play-again:hover {
+    background-color: #24669b;
+}
+
+.hidden {
+    display: none !important;
+}
